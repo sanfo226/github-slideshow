@@ -1,5 +1,5 @@
 #!/bin/sh
-
+# YOO MAN TU ES A LA MAİSON ? 
 set -e
 
 cd "$(dirname "$0")/.."
